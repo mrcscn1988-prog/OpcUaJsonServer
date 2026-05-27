@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "Temperature",
+    "DataType": "Double",
+    "Value": 22.5,
+    "NodeId": "ns=2;s=Temperature"
+  },
+  {
+    "Name": "Pressure",
+    "DataType": "Double",
+    "Value": 1.2,
+    "NodeId": "ns=2;s=Pressure"
+  },
+  {
+    "Name": "MachineRunning",
+    "DataType": "Boolean",
+    "Value": true,
+    "NodeId": "ns=2;s=MachineRunning"
+  }
+]
